@@ -4,6 +4,8 @@ RomLogger に関心を持っていただき、ありがとうございます。�
 
 *Issues and pull requests in English are welcome.*
 
+参加するときは[行動規範](https://github.com/RomLogger-Project/.github/blob/main/CODE_OF_CONDUCT.md)に従ってください。
+
 ## 公開してはいけない情報
 
 Issue、プルリクエスト、添付のログや画面には、次の情報を含めないでください。
