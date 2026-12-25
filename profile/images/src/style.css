@@ -1,0 +1,5 @@
+/* render.mjs が NODE_PATH の @fontsource-variable/noto-sans-jp を読み込む */
+:root { --bg:#0b0d10; --panel:#15191f; --line:#2b323c; --text:#f2f4f7; --dim:#a3adb9; --red:#ff4338; --blue:#4fc3f7; }
+* { box-sizing:border-box; margin:0; }
+body { background:transparent; font-family:"Noto Sans JP Variable",sans-serif; color:var(--text); }
+#figure { width:1000px; background:var(--bg); border-radius:18px; position:relative; overflow:hidden; }

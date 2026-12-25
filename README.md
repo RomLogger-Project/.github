@@ -5,6 +5,7 @@ RomLogger-Project 組織の共通ファイルを置くリポジトリです。
 | ファイル | 役割 |
 | --- | --- |
 | [profile/README.md](profile/README.md) | [組織のトップページ](https://github.com/RomLogger-Project)に表示される紹介文 |
+| [profile/images/](profile/images) | 紹介文の画像。図の元データと書き出し用のスクリプトは `src/` |
 | [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE) | Issue の入力フォーム（不具合の報告、機能の提案） |
 | [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | プルリクエストの本文のひな形 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 参加の手引き |
