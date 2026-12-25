@@ -1,0 +1,26 @@
+name: 機能の提案 / Feature request
+description: 新しい機能や改善の提案
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ECU への書き込み、ROM の読み書き、故障コードの消去、車両の制御は対象外です。この Issue は公開されるため、位置情報、車両を識別できる情報、認証情報は書かないでください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 困っていること
+      description: どのような場面で、何ができないか
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 提案する動作
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足
+      description: 代わりに試した方法、車種や接続アダプターなど
