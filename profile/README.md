@@ -82,21 +82,21 @@ RomLogger は、車の ECU から回転数、水温、ブースト圧などを�
 サーバーは Docker があれば、次のコマンドで起動できます。
 
 ```bash
-git clone https://github.com/zawa356/RomRaiderServer.git
-cd RomRaiderServer
+git clone https://github.com/RomLogger-Project/RomLogger-Server.git
+cd RomLogger-Server
 docker compose up -d --build
 docker compose logs web   # 初期設定に使う確認コードが表示されます
 ```
 
-`http://localhost:8080` を開いて確認コードを入力し、車両を登録します。スマートフォンや AI とつなぐには HTTPS の入口が必要です。続きは[1台で動かす手順](https://github.com/zawa356/RomRaiderServer/blob/main/docs/ops/standalone.md)にあります。
+`http://localhost:8080` を開いて確認コードを入力し、車両を登録します。スマートフォンや AI とつなぐには HTTPS の入口が必要です。続きは[1台で動かす手順](https://github.com/RomLogger-Project/RomLogger-Server/blob/main/docs/ops/standalone.md)にあります。
 
 ## 開発状況
 
 | リポジトリ | 役割 | 状況 | ライセンス |
 | --- | --- | --- | --- |
-| [**RomLogger_AndroidApp**](https://github.com/zawa356/RomLogger_AndroidApp) | 車載端末で計測する Android アプリ | 試験版。公開中の rc.1 には実車で ECU の値を読めない不具合があり、修正版を準備中 | MIT |
-| [**RomRaider_agent**](https://romlogger-project.github.io/windows/) | RomRaider Logger と連携する Windows アプリ | 正式な配布は未開始。合成データで確認済み、実車では未確認 | 未定 |
-| [**RomRaiderServer**](https://github.com/zawa356/RomRaiderServer) | 受信、保存、Web Console、AI 連携 | 試験段階。Docker で起動できます。スマートフォンや AI を含めた1台構成での通し確認はこれから | MIT |
+| [**RomLogger-Android**](https://github.com/RomLogger-Project/RomLogger-Android) | 車載端末で計測する Android アプリ | 試験版。公開中の rc.1 には実車で ECU の値を読めない不具合があり、修正版を準備中 | MIT |
+| [**RomLogger-Windows**](https://romlogger-project.github.io/windows/) | RomRaider Logger と連携する Windows アプリ | 正式な配布は未開始。合成データで確認済み、実車では未確認 | 未定 |
+| [**RomLogger-Server**](https://github.com/RomLogger-Project/RomLogger-Server) | 受信、保存、Web Console、AI 連携 | 試験段階。Docker で起動できます。スマートフォンや AI を含めた1台構成での通し確認はこれから | MIT |
 
 ## 安全とプライバシー
 
