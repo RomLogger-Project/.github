@@ -18,7 +18,33 @@ RomLogger は、車の ECU から回転数、水温、ブースト圧などを�
 > [!NOTE]
 > 試験段階のソフトウェアです。正式版はまだ公開していません。以下の画面と機能は開発中の版のもので、公開中の試験版（Android v0.1.0-rc.1）とは異なります。各アプリの状況は[開発状況](#開発状況)をご覧ください。
 
-<!-- screenshots -->
+## 画面
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RomLogger-Project/.github/main/profile/images/screens/android-meter.png" alt="Android アプリのメーター画面。ブースト圧と空燃比の丸メーター、ノック補正、IAM、点火時期、吸気温の数値が並ぶ。" width="100%">
+</p>
+<p align="center"><b>Android アプリのメーター</b>：記録しながら、現在の値と最小・最大を表示します</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/RomLogger-Project/.github/main/profile/images/screens/web-analysis.png" alt="Web Console の解析画面。回転数、ブースト圧、スロットル開度のグラフが時刻をそろえて縦に並ぶ。"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/RomLogger-Project/.github/main/profile/images/screens/web-trips.png" alt="Web Console の走行履歴。走行の軌跡、速度のグラフ、距離や平均速度の集計を表示する。"></td>
+  </tr>
+  <tr>
+    <td><b>Web Console の解析</b>：複数の項目を同じ時間軸で比べます</td>
+    <td><b>Web Console の走行履歴</b>：軌跡と速度を照らし合わせます</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/RomLogger-Project/.github/main/profile/images/screens/android-meter-engine.png" alt="Android アプリで10項目を同時に表示したメーター画面。下限を下回った項目は黄色の枠で示される。"></td>
+    <td><img src="https://raw.githubusercontent.com/RomLogger-Project/.github/main/profile/images/screens/android-settings.png" alt="Android アプリの設定画面。画面に出す項目のプリセットと、記録する項目を別々に選ぶ。"></td>
+  </tr>
+  <tr>
+    <td><b>多項目の表示</b>：項目の数に合わせて並べ方が変わります</td>
+    <td><b>項目の選択</b>：記録する項目と画面に出す項目を別々に選びます</td>
+  </tr>
+</table>
+
+<sub>画面の値と車両は、すべて架空のデータです。</sub>
 
 ## できること
 
@@ -70,7 +96,7 @@ docker compose logs web   # 初期設定に使う確認コードが表示され�
 | --- | --- | --- | --- |
 | [**RomLogger_AndroidApp**](https://github.com/zawa356/RomLogger_AndroidApp) | 車載端末で計測する Android アプリ | 試験版。公開中の rc.1 には実車で ECU の値を読めない不具合があり、修正版を準備中 | MIT |
 | [**RomRaider_agent**](https://romlogger-project.github.io/windows/) | RomRaider Logger と連携する Windows アプリ | 正式な配布は未開始。合成データで確認済み、実車では未確認 | 未定 |
-| [**RomRaiderServer**](https://github.com/zawa356/RomRaiderServer) | 受信、保存、Web Console、AI 連携 | 自分で構築して利用できます | MIT |
+| [**RomRaiderServer**](https://github.com/zawa356/RomRaiderServer) | 受信、保存、Web Console、AI 連携 | 試験段階。Docker で起動できます。スマートフォンや AI を含めた1台構成での通し確認はこれから | MIT |
 
 ## 安全とプライバシー
 
