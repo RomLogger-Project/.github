@@ -13,10 +13,10 @@
 
 RomLogger は、車の ECU から回転数、水温、ブースト圧などを読み取り、GPS や加速度と一緒に自分のサーバーへ記録するソフトウェアです。記録はブラウザのグラフや地図で確認でき、ChatGPT や Claude に「最後の走行で水温はどこまで上がった？」と聞いて調べることもできます。
 
-スバル車（SSM / K-Line）と OpenPort 2.0 の組み合わせを中心に開発しています。
+スバル車（SSM / K-Line）と OpenPort 2.0 の組み合わせで開発しています。実車で確認しているのは、開発者の車両1台だけです。
 
 > [!NOTE]
-> 試験段階のソフトウェアです。正式版はまだ公開していません。各アプリの状況は[開発状況](#開発状況)をご覧ください。
+> 試験段階のソフトウェアです。正式版はまだ公開していません。以下の画面と機能は開発中の版のもので、公開中の試験版（Android v0.1.0-rc.1）とは異なります。各アプリの状況は[開発状況](#開発状況)をご覧ください。
 
 <!-- screenshots -->
 
@@ -27,7 +27,7 @@ RomLogger は、車の ECU から回転数、水温、ブースト圧などを�
 | **計測する** | Android の車載端末だけで、ECU、GPS、加速度を記録し、メーターに表示します。Windows では RomRaider Logger の計測を記録します。 |
 | **途切れても残す** | 計測値は先に端末へ保存します。通信が切れている間も記録を続け、つながると未送信の分を送ります。 |
 | **ブラウザで見る** | 複数の項目をグラフで比べ、走行の軌跡を地図で確認し、CSV に出力できます。 |
-| **AI に聞く** | ChatGPT や Claude から記録を検索し、統計を取れます。端末で許可すれば、計測項目やメーター表示の変更も頼めます。 |
+| **AI に聞く** | ChatGPT や Claude から記録を検索し、統計を取れます。端末で許可すれば、計測項目やメーター表示の変更、記録の開始も頼めます。 |
 
 ## 仕組み
 
@@ -69,7 +69,7 @@ docker compose logs web   # 初期設定に使う確認コードが表示され�
 | リポジトリ | 役割 | 状況 | ライセンス |
 | --- | --- | --- | --- |
 | [**RomLogger_AndroidApp**](https://github.com/zawa356/RomLogger_AndroidApp) | 車載端末で計測する Android アプリ | 試験版。公開中の rc.1 には実車で ECU の値を読めない不具合があり、修正版を準備中 | MIT |
-| [**RomRaider_agent**](https://github.com/RomLogger-Project/RomRaider_agent) | RomRaider Logger と連携する Windows アプリ | 合成データで確認済み。実車では未確認 | 未定 |
+| [**RomRaider_agent**](https://romlogger-project.github.io/windows/) | RomRaider Logger と連携する Windows アプリ | 正式な配布は未開始。合成データで確認済み、実車では未確認 | 未定 |
 | [**RomRaiderServer**](https://github.com/zawa356/RomRaiderServer) | 受信、保存、Web Console、AI 連携 | 自分で構築して利用できます | MIT |
 
 ## 安全とプライバシー
